@@ -1,0 +1,9 @@
+{
+  "grid": {
+    "10.image": ["@file:public_reference.png"],
+    "7.seed": [11, 22],
+    "7.cfg": [5.0, 7.0]
+  },
+  "grid_axes": ["7.seed", "7.cfg"],
+  "group_by": ["7.cfg"]
+}

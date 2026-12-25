@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-batch-runner"
+version = "0.1.0"
+description = "Traceable ComfyUI batches, recovery, and manual review"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+comfyui-batch-runner = "comfyui_batch_runner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
